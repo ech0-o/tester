@@ -562,16 +562,40 @@
             return -1;
         }
 
-        
+        unsigned int _freq = freq / 1000;
+
+        CCM->CBCMR &= ~(3u << 18);
+        CCM->CBCMR |= (1u << 18);
+        CCM->CBCDR &= ~(1u << 25);
+        while(CCM->CDHIPR & (1u << 5));
+
+        CCM->CBCDR &= ~(7u << 10);
+        CCM->CBCDR |= (2u << 10);
+        while(CCM->CDHIPR & (1u << 1));
 
         return 0;
 #endif
     }
     static int _init_ipg_root(const e_IMX6UL_CLK_TYPE_t type, const unsigned int freq) {
+#if 0
         (void)type; FSL_CLOCK_LOG_INFO("Init IPG CLK ROOT to %u kHz", freq); return 0;
+#else
+        unsigned int _freq = freq / 1000;
+
+        CCM->CBCDR &= ~(3u << 8);
+        CCM->CBCDR |= (1u << 8); //set IPG_PODF
+#endif
     }
     static int _init_perclk_root(const e_IMX6UL_CLK_TYPE_t type, const unsigned int freq) {
+#if 0
         (void)type; FSL_CLOCK_LOG_INFO("Init PERCLK CLK ROOT to %u kHz", freq); return 0;
+#else
+        unsigned int _freq = freq / 1000;
+
+        CCM->CSCMR1 &= ~(1u << 6);
+        CCM->CSCMR1 &= ~(0x3F);
+        CCM->CSCMR1 |= 0;
+#endif
     }
         
     /* 初始化函数指针表，索引与枚举 e_IMX6UL_CLK_TYPE_t 严格对齐 */
