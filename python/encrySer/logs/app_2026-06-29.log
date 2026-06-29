@@ -1,0 +1,60 @@
+2026-06-29 08:20:40.076 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-29 08:20:40.083 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-29 08:20:55.136 | INFO     | encryGui:run_server:289 - Business server binding on 127.0.0.1:5555
+2026-06-29 08:20:57.763 | INFO     | encryTool:on_connect:92 - New connection from ('127.0.0.1', 49272) (thread ID: -1261438144)
+2026-06-29 08:20:57.785 | INFO     | encryGui:add_client:207 - Client connected: ('127.0.0.1', 49272)
+2026-06-29 08:21:01.093 | INFO     | encryTool:exposed_hello:104 - rcv Hello from client
+2026-06-29 08:21:04.064 | INFO     | encryTool:exposed_hello:104 - rcv Hello from client
+2026-06-29 08:21:05.459 | INFO     | encryTool:exposed_hello:104 - rcv Hello from client
+2026-06-29 08:21:09.311 | INFO     | encryTool:on_disconnect:99 - Connection closed, cleaning up... (thread ID: -1261438144)
+2026-06-29 08:21:09.325 | INFO     | encryGui:remove_client:216 - Client disconnected: ('127.0.0.1', 49272)
+2026-06-29 08:29:01.083 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-29 08:29:01.084 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-29 08:34:56.086 | INFO     | encryGui:_load_config:119 - Encryption server default: 1.0.0.0:6666
+2026-06-29 08:34:56.087 | INFO     | encryGui:_load_config:120 - Business server default: 2.0.0.0:5555
+2026-06-29 08:34:59.425 | INFO     | encryGui:_load_config:119 - Encryption server default: 1.0.0.0:6666
+2026-06-29 08:34:59.426 | INFO     | encryGui:_load_config:120 - Business server default: 2.0.0.0:5555
+2026-06-29 08:35:01.921 | ERROR    | encryGui:run_server:302 - Failed to bind server: [Errno 99] Cannot assign requested address
+2026-06-29 08:35:09.337 | INFO     | encryGui:run_server:297 - Business server binding on 127.0.0.1:5555
+2026-06-29 08:35:10.467 | INFO     | encryGui:on_closing:319 - Stopping RPC server...
+2026-06-29 08:41:28.914 | INFO     | encryGui:_load_config:119 - Encryption server default: 1.0.0.0:6666
+2026-06-29 08:41:28.914 | INFO     | encryGui:_load_config:120 - Business server default: 2.0.0.0:5555
+2026-06-29 08:41:30.800 | INFO     | encryGui:connect_encryServer:259 - Connecting to encryption server 1.0.0.0:6666
+2026-06-29 08:41:30.802 | INFO     | encryTool:ConnectDevice:63 - ConnectDevice called: host=1.0.0.0, port=6666, ctime=5
+2026-06-29 08:41:35.808 | INFO     | encryTool:ConnectDevice:66 - ConnectDevice return 0
+2026-06-29 08:41:39.967 | WARNING  | encryGui:connect_encryServer:247 - Already connected to the encrypted server!
+2026-06-29 08:41:40.773 | ERROR    | encryGui:run_server:305 - Failed to bind server: [Errno 99] Cannot assign requested address
+2026-06-29 08:41:45.820 | INFO     | encryGui:run_server:300 - Business server binding on 127.0.0.1:5555
+2026-06-29 08:41:54.502 | INFO     | encryTool:on_connect:92 - New connection from ('127.0.0.1', 49284) (thread ID: -1262142656)
+2026-06-29 08:41:54.579 | INFO     | encryGui:add_client:214 - Client connected: ('127.0.0.1', 49284)
+2026-06-29 08:41:56.219 | INFO     | encryTool:exposed_hello:104 - rcv Hello from client
+2026-06-29 08:41:58.700 | INFO     | encryTool:on_disconnect:99 - Connection closed, cleaning up... (thread ID: -1262142656)
+2026-06-29 08:41:58.706 | INFO     | encryGui:remove_client:223 - Client disconnected: ('127.0.0.1', 49284)
+2026-06-29 08:41:59.632 | INFO     | encryGui:on_closing:322 - Stopping RPC server...
+2026-06-29 08:41:59.633 | INFO     | encryGui:on_closing:329 - Waiting for server thread to finish...
+2026-06-29 09:05:39.627 | INFO     | encryGui:_load_config:119 - Encryption server default: 1.0.0.0:6666
+2026-06-29 09:05:39.628 | INFO     | encryGui:_load_config:120 - Business server default: 2.0.0.0:5555
+2026-06-29 16:42:17.268 | INFO     | encryGui:_load_config:119 - Encryption server default: 1.0.0.0:6666
+2026-06-29 16:42:17.269 | INFO     | encryGui:_load_config:120 - Business server default: 2.0.0.0:5555
+2026-06-29 17:00:06.142 | INFO     | encryGui:_load_config:119 - Encryption server default: 1.0.0.0:6666
+2026-06-29 17:00:06.142 | INFO     | encryGui:_load_config:120 - Business server default: 2.0.0.0:5555
+2026-06-29 17:46:33.603 | INFO     | encryGui:_load_config:119 - Encryption server default: 1.0.0.0:6666
+2026-06-29 17:46:33.603 | INFO     | encryGui:_load_config:120 - Business server default: 2.0.0.0:5555
+2026-06-29 17:46:59.192 | INFO     | encryGui:run_server:300 - Business server binding on 127.0.0.1:5555
+2026-06-29 17:47:02.730 | INFO     | encryGui:connect_encryServer:259 - Connecting to encryption server 1.0.0.0:6666
+2026-06-29 17:47:02.731 | INFO     | encryTool:ConnectDevice:63 - ConnectDevice called: host=1.0.0.0, port=6666, ctime=5
+2026-06-29 17:47:07.738 | INFO     | encryTool:ConnectDevice:66 - ConnectDevice return 0
+2026-06-29 17:47:11.747 | INFO     | encryTool:on_connect:92 - New connection from ('127.0.0.1', 49296) (thread ID: -1261438144)
+2026-06-29 17:47:11.787 | INFO     | encryGui:add_client:214 - Client connected: ('127.0.0.1', 49296)
+2026-06-29 17:47:13.766 | INFO     | encryTool:exposed_hello:104 - rcv Hello from client
+2026-06-29 17:47:15.590 | INFO     | encryTool:exposed_hello:104 - rcv Hello from client
+2026-06-29 17:47:19.648 | INFO     | encryTool:on_disconnect:99 - Connection closed, cleaning up... (thread ID: -1261438144)
+2026-06-29 17:47:19.739 | INFO     | encryGui:remove_client:223 - Client disconnected: ('127.0.0.1', 49296)
+2026-06-29 17:48:07.899 | INFO     | encryGui:on_closing:322 - Stopping RPC server...
+2026-06-29 17:48:07.903 | INFO     | encryGui:on_closing:329 - Waiting for server thread to finish...
+2026-06-29 17:53:28.591 | INFO     | encryGui:_load_config:119 - Encryption server default: 1.0.0.0:6666
+2026-06-29 17:53:28.591 | INFO     | encryGui:_load_config:120 - Business server default: 2.0.0.0:5555
+2026-06-29 17:54:42.725 | INFO     | encryGui:_load_config:119 - Encryption server default: 127.0.0.1:6666
+2026-06-29 17:54:42.725 | INFO     | encryGui:_load_config:120 - Business server default: 127.0.0.1:5555
+2026-06-29 17:54:46.559 | INFO     | encryGui:_load_config:119 - Encryption server default: 127.0.0.1:6666
+2026-06-29 17:54:46.560 | INFO     | encryGui:_load_config:120 - Business server default: 127.0.0.1:5555

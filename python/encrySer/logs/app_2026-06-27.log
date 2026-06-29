@@ -1,0 +1,88 @@
+2026-06-27 12:05:30.006 | INFO     | encryGui:_load_config:109 - Encryption server default: 1.0.0.0:6666
+2026-06-27 12:05:30.006 | INFO     | encryGui:_load_config:110 - Business server default: 2.0.0.0:5555
+2026-06-27 12:05:33.356 | INFO     | encryGui:start_server:278 - Starting business server on 2.0.0.0:5555
+2026-06-27 12:05:35.310 | WARNING  | encryGui:start_server:263 - Business Server is already listening!
+2026-06-27 12:05:35.977 | INFO     | encryGui:connect_encryServer:249 - Connecting to encryption server 1.0.0.0:6666
+2026-06-27 12:05:35.977 | INFO     | encryTool:ConnectDevice:63 - ConnectDevice called: host=1.0.0.0, port=6666, ctime=5
+2026-06-27 12:05:40.983 | INFO     | encryTool:ConnectDevice:66 - ConnectDevice return 0
+2026-06-27 12:05:43.069 | WARNING  | encryGui:connect_encryServer:237 - Already connected to the encrypted server!
+2026-06-27 13:55:02.363 | INFO     | encryGui:_load_config:109 - Encryption server default: 1.0.0.0:6666
+2026-06-27 13:55:02.363 | INFO     | encryGui:_load_config:110 - Business server default: 2.0.0.0:5555
+2026-06-27 14:21:48.316 | INFO     | encryGui:_load_config:109 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:21:48.316 | INFO     | encryGui:_load_config:110 - Business server default: 2.0.0.0:5555
+2026-06-27 14:21:53.038 | INFO     | encryGui:connect_encryServer:249 - Connecting to encryption server 1.0.0.0:6666
+2026-06-27 14:21:53.038 | INFO     | encryTool:ConnectDevice:63 - ConnectDevice called: host=1.0.0.0, port=6666, ctime=5
+2026-06-27 14:21:58.044 | INFO     | encryTool:ConnectDevice:66 - ConnectDevice return 0
+2026-06-27 14:22:34.115 | INFO     | encryGui:_load_config:111 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:22:34.116 | INFO     | encryGui:_load_config:112 - Business server default: 2.0.0.0:5555
+2026-06-27 14:23:06.558 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:23:06.558 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 14:23:35.513 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:23:35.513 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 14:24:18.028 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:24:18.028 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 14:24:42.484 | WARNING  | encryGui:start_server:266 - Business Server is already listening!
+2026-06-27 14:24:44.799 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:24:44.799 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 14:24:50.944 | INFO     | encryGui:run_server:289 - Starting business server on 0.0.0.0:5555
+2026-06-27 14:24:57.488 | INFO     | encryGui:connect_encryServer:252 - Connecting to encryption server 1.0.0.0:6666
+2026-06-27 14:24:57.488 | INFO     | encryTool:ConnectDevice:63 - ConnectDevice called: host=1.0.0.0, port=6666, ctime=5
+2026-06-27 14:25:02.494 | INFO     | encryTool:ConnectDevice:66 - ConnectDevice return 0
+2026-06-27 14:26:10.739 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:26:10.742 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 14:26:20.421 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:26:20.422 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 14:26:24.914 | INFO     | encryGui:run_server:289 - Starting business server on 0.0.0.0:5555
+2026-06-27 14:26:28.102 | INFO     | encryGui:connect_encryServer:252 - Connecting to encryption server 1.0.0.0:6666
+2026-06-27 14:26:28.103 | INFO     | encryTool:ConnectDevice:63 - ConnectDevice called: host=1.0.0.0, port=6666, ctime=5
+2026-06-27 14:26:33.108 | INFO     | encryTool:ConnectDevice:66 - ConnectDevice return 0
+2026-06-27 14:40:16.288 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:40:16.289 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 14:40:18.476 | ERROR    | encryGui:run_server:300 - Unexpected error: 'encryGUI' object has no attribute 'RPCAdpt'
+2026-06-27 14:40:28.445 | INFO     | encryGui:connect_encryServer:252 - Connecting to encryption server 1.0.0.0:6666
+2026-06-27 14:40:28.446 | INFO     | encryTool:ConnectDevice:63 - ConnectDevice called: host=1.0.0.0, port=6666, ctime=5
+2026-06-27 14:40:33.447 | INFO     | encryTool:ConnectDevice:66 - ConnectDevice return 0
+2026-06-27 14:44:54.280 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:44:54.280 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 14:44:57.340 | ERROR    | encryGui:run_server:300 - Unexpected error: 'encryGUI' object has no attribute 'RPCAdpt'
+2026-06-27 14:46:06.573 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:46:06.573 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 14:46:08.841 | ERROR    | encryGui:run_server:299 - Unexpected error: 'encryGUI' object has no attribute 'cfgFile'
+2026-06-27 14:46:54.649 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:46:54.650 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 14:46:57.132 | ERROR    | encryGui:run_server:295 - Failed to bind server: [Errno 99] Cannot assign requested address
+2026-06-27 14:47:04.283 | INFO     | encryGui:run_server:289 - Business server binding on 0.0.0.0:5555
+2026-06-27 14:47:06.254 | INFO     | encryGui:connect_encryServer:252 - Connecting to encryption server 1.0.0.0:6666
+2026-06-27 14:47:06.255 | INFO     | encryTool:ConnectDevice:63 - ConnectDevice called: host=1.0.0.0, port=6666, ctime=5
+2026-06-27 14:47:11.261 | INFO     | encryTool:ConnectDevice:66 - ConnectDevice return 0
+2026-06-27 14:52:58.020 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:52:58.020 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 14:53:07.406 | INFO     | encryGui:run_server:289 - Business server binding on 192.168.26.130:5555
+2026-06-27 14:53:33.265 | INFO     | encryTool:on_connect:92 - New connection from ('192.168.26.130', 59832) (thread ID: -1261438144)
+2026-06-27 14:53:33.314 | INFO     | encryGui:add_client:207 - Client connected: ('192.168.26.130', 59832)
+2026-06-27 14:53:39.156 | INFO     | encryTool:exposed_hello:104 - rcv Hello from client
+2026-06-27 14:53:47.091 | INFO     | encryTool:exposed_hello:104 - rcv Hello
+2026-06-27 14:54:03.721 | INFO     | encryTool:on_disconnect:99 - Connection closed, cleaning up... (thread ID: -1261438144)
+2026-06-27 14:54:03.735 | INFO     | encryGui:remove_client:216 - Client disconnected: ('192.168.26.130', 59832)
+2026-06-27 14:55:52.577 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 14:55:52.578 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 14:55:59.746 | INFO     | encryGui:run_server:289 - Business server binding on 192.168.26.130:5555
+2026-06-27 14:56:06.118 | INFO     | encryTool:on_connect:92 - New connection from ('192.168.26.130', 59838) (thread ID: -1261438144)
+2026-06-27 14:56:06.206 | INFO     | encryGui:add_client:207 - Client connected: ('192.168.26.130', 59838)
+2026-06-27 14:56:08.139 | INFO     | encryTool:exposed_hello:104 - rcv Hello from client
+2026-06-27 14:56:11.198 | INFO     | encryTool:exposed_hello:104 - rcv Hello from client
+2026-06-27 14:56:32.426 | INFO     | encryTool:on_disconnect:99 - Connection closed, cleaning up... (thread ID: -1261438144)
+2026-06-27 14:56:32.485 | INFO     | encryGui:remove_client:216 - Client disconnected: ('192.168.26.130', 59838)
+2026-06-27 14:57:11.308 | INFO     | encryTool:on_connect:92 - New connection from ('192.168.26.130', 59856) (thread ID: -1261438144)
+2026-06-27 14:57:11.382 | INFO     | encryGui:add_client:207 - Client connected: ('192.168.26.130', 59856)
+2026-06-27 14:57:14.934 | INFO     | encryTool:exposed_hello:104 - rcv Hello from client
+2026-06-27 14:59:09.743 | INFO     | encryTool:on_disconnect:99 - Connection closed, cleaning up... (thread ID: -1261438144)
+2026-06-27 14:59:09.802 | INFO     | encryGui:remove_client:216 - Client disconnected: ('192.168.26.130', 59856)
+2026-06-27 15:03:55.885 | INFO     | encryGui:_load_config:112 - Encryption server default: 1.0.0.0:6666
+2026-06-27 15:03:55.885 | INFO     | encryGui:_load_config:113 - Business server default: 2.0.0.0:5555
+2026-06-27 15:04:07.897 | INFO     | encryGui:run_server:289 - Business server binding on 0.0.0.0:5555
+2026-06-27 15:04:23.842 | INFO     | encryTool:on_connect:92 - New connection from ('192.168.26.130', 59862) (thread ID: -1261438144)
+2026-06-27 15:04:23.917 | INFO     | encryGui:add_client:207 - Client connected: ('192.168.26.130', 59862)
+2026-06-27 15:04:30.398 | INFO     | encryTool:exposed_hello:104 - rcv Hello from client
+2026-06-27 15:04:36.070 | INFO     | encryTool:on_disconnect:99 - Connection closed, cleaning up... (thread ID: -1261438144)
+2026-06-27 15:04:36.114 | INFO     | encryGui:remove_client:216 - Client disconnected: ('192.168.26.130', 59862)

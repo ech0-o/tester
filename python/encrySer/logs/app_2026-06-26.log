@@ -1,0 +1,46 @@
+2026-06-26 15:57:51.314 | INFO     | encryGui:_load_config:109 - Encryption server default: 1.0.0.0:6666
+2026-06-26 15:57:51.314 | INFO     | encryGui:_load_config:110 - Business server default: 2.0.0.0:5555
+2026-06-26 15:58:00.807 | ERROR    | encryGui:connect_encryServer:243 - Invalid host 257.0.0.0!
+2026-06-26 15:58:06.794 | ERROR    | encryGui:connect_encryServer:247 - Invalid port 66665!
+2026-06-26 15:58:11.911 | INFO     | encryGui:connect_encryServer:249 - Connecting to encryption server 3.0.0.0:6665
+2026-06-26 15:58:11.911 | INFO     | encryTool:ConnectDevice:59 - ConnectDevice called: host=3.0.0.0, port=6665, ctime=5
+2026-06-26 15:58:16.917 | INFO     | encryTool:ConnectDevice:62 - ConnectDevice return 0
+2026-06-26 15:58:29.500 | INFO     | encryGui:start_server:266 - Starting business server on 2.0.0.0:5555
+2026-06-26 15:58:38.107 | WARNING  | encryGui:connect_encryServer:237 - Already connected to the encrypted server!
+2026-06-26 15:58:39.283 | WARNING  | encryGui:start_server:263 - Business Server is already listening!
+2026-06-26 16:03:47.394 | INFO     | encryGui:_load_config:109 - Encryption server default: 1.0.0.0:6666
+2026-06-26 16:03:47.395 | INFO     | encryGui:_load_config:110 - Business server default: 2.0.0.0:5555
+2026-06-26 16:03:51.680 | INFO     | encryGui:connect_encryServer:249 - Connecting to encryption server 1.0.0.0:6666
+2026-06-26 16:03:51.681 | INFO     | encryTool:ConnectDevice:59 - ConnectDevice called: host=1.0.0.0, port=6666, ctime=5
+2026-06-26 16:03:56.687 | INFO     | encryTool:ConnectDevice:62 - ConnectDevice return 0
+2026-06-26 16:03:58.723 | INFO     | encryGui:start_server:266 - Starting business server on 2.0.0.0:5555
+2026-06-26 16:04:01.044 | WARNING  | encryGui:connect_encryServer:237 - Already connected to the encrypted server!
+2026-06-26 16:04:03.332 | WARNING  | encryGui:start_server:263 - Business Server is already listening!
+2026-06-26 16:34:51.969 | INFO     | encryGui:_load_config:109 - Encryption server default: 1.0.0.0:6666
+2026-06-26 16:34:51.970 | INFO     | encryGui:_load_config:110 - Business server default: 2.0.0.0:5555
+2026-06-26 16:34:54.397 | INFO     | encryGui:start_server:266 - Starting business server on 2.0.0.0:5555
+2026-06-26 16:34:55.477 | INFO     | encryGui:connect_encryServer:249 - Connecting to encryption server 1.0.0.0:6666
+2026-06-26 16:34:55.478 | INFO     | encryTool:ConnectDevice:59 - ConnectDevice called: host=1.0.0.0, port=6666, ctime=5
+2026-06-26 16:35:00.484 | INFO     | encryTool:ConnectDevice:62 - ConnectDevice return 0
+2026-06-26 16:35:02.902 | WARNING  | encryGui:connect_encryServer:237 - Already connected to the encrypted server!
+2026-06-26 16:35:04.057 | WARNING  | encryGui:start_server:263 - Business Server is already listening!
+2026-06-26 16:35:09.357 | WARNING  | encryGui:connect_encryServer:237 - Already connected to the encrypted server!
+2026-06-26 16:35:11.300 | INFO     | encryGui:_load_config:109 - Encryption server default: 1.0.0.0:6666
+2026-06-26 16:35:11.300 | INFO     | encryGui:_load_config:110 - Business server default: 2.0.0.0:5555
+2026-06-26 16:35:17.406 | ERROR    | encryGui:connect_encryServer:243 - Invalid host 1.0.0.!
+2026-06-26 16:35:19.597 | ERROR    | encryGui:connect_encryServer:247 - Invalid port 66661!
+2026-06-26 16:35:21.709 | INFO     | encryGui:connect_encryServer:249 - Connecting to encryption server 1.0.0.0:6666
+2026-06-26 16:35:21.709 | INFO     | encryTool:ConnectDevice:59 - ConnectDevice called: host=1.0.0.0, port=6666, ctime=5
+2026-06-26 16:35:26.715 | INFO     | encryTool:ConnectDevice:62 - ConnectDevice return 0
+2026-06-26 16:37:23.857 | INFO     | encryGui:_load_config:109 - Encryption server default: 1.0.0.0:6666
+2026-06-26 16:37:23.858 | INFO     | encryGui:_load_config:110 - Business server default: 2.0.0.0:5555
+2026-06-26 16:37:30.871 | ERROR    | encryGui:start_server:269 - Invalid host 2.0.0.256!
+2026-06-26 16:37:36.274 | INFO     | encryGui:start_server:276 - Starting business server on 2.0.0.0:55551
+2026-06-26 17:58:23.966 | INFO     | encryGui:_load_config:109 - Encryption server default: 1.0.0.0:6666
+2026-06-26 17:58:23.966 | INFO     | encryGui:_load_config:110 - Business server default: 2.0.0.0:5555
+2026-06-26 17:58:26.765 | INFO     | encryGui:connect_encryServer:249 - Connecting to encryption server 1.0.0.0:6666
+2026-06-26 17:58:26.767 | INFO     | encryTool:ConnectDevice:63 - ConnectDevice called: host=1.0.0.0, port=6666, ctime=5
+2026-06-26 17:58:31.770 | INFO     | encryTool:ConnectDevice:66 - ConnectDevice return 0
+2026-06-26 17:58:34.918 | WARNING  | encryGui:connect_encryServer:237 - Already connected to the encrypted server!
+2026-06-26 17:59:29.197 | INFO     | encryGui:_load_config:109 - Encryption server default: 1.0.0.0:6666
+2026-06-26 17:59:29.197 | INFO     | encryGui:_load_config:110 - Business server default: 2.0.0.0:5555
