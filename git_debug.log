@@ -1,0 +1,59 @@
+14:01:28.977282 git.c:344               trace: built-in: git 'pull'
+14:01:28.977809 run-command.c:334       trace: run_command: 'fetch' '--update-head-ok'
+14:01:28.978293 exec_cmd.c:120          trace: exec: 'git' 'fetch' '--update-head-ok'
+14:01:28.987258 git.c:344               trace: built-in: git 'fetch' '--update-head-ok'
+14:01:28.989342 run-command.c:334       trace: run_command: 'git-remote-https' 'origin' 'https://github.com/ech0-o/tester.git'
+* Couldn't find host github.com in the .netrc file; using defaults
+*   Trying 20.205.243.166...
+* Connected to github.com (20.205.243.166) port 443 (#0)
+* found 129 certificates in /etc/ssl/certs/ca-certificates.crt
+* found 521 certificates in /etc/ssl/certs
+* ALPN, offering http/1.1
+* SSL connection using TLS1.2 / ECDHE_ECDSA_AES_128_GCM_SHA256
+* 	 server certificate verification OK
+* 	 server certificate status verification SKIPPED
+* 	 common name: github.com (matched)
+* 	 server certificate expiration date OK
+* 	 server certificate activation date OK
+* 	 certificate public key: EC
+* 	 certificate version: #3
+* 	 subject: CN=github.com
+* 	 start date: Tue, 05 May 2026 00:00:00 GMT
+* 	 expire date: Sun, 02 Aug 2026 23:59:59 GMT
+* 	 issuer: C=GB,O=Sectigo Limited,CN=Sectigo Public Server Authentication CA DV E36
+* 	 compression: NULL
+* ALPN, server accepted to use http/1.1
+> GET /ech0-o/tester.git/info/refs?service=git-upload-pack HTTP/1.1
+Host: github.com
+User-Agent: git/2.7.4
+Accept: */*
+Accept-Encoding: gzip
+Accept-Language: en-US, *;q=0.9
+Pragma: no-cache
+
+< HTTP/1.1 200 OK
+< Server: GitHub-Babel/3.0
+< Content-Type: application/x-git-upload-pack-advertisement
+< Content-Security-Policy: default-src 'none'; sandbox
+< expires: Fri, 01 Jan 1980 00:00:00 GMT
+< pragma: no-cache
+< Cache-Control: no-cache, max-age=0, must-revalidate
+< Vary: Accept-Encoding
+< Transfer-Encoding: chunked
+< Date: Tue, 23 Jun 2026 06:01:29 GMT
+< X-Frame-Options: DENY
+< Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+< X-GitHub-Request-Id: CFD3:AAA67:7679AE:808A3F:6A3A2139
+< 
+* Connection #0 to host github.com left intact
+14:01:29.973461 run-command.c:334       trace: run_command: 'rev-list' '--objects' '--stdin' '--not' '--all' '--quiet'
+14:01:29.987580 run-command.c:334       trace: run_command: 'rev-list' '--objects' '--stdin' '--not' '--all'
+14:01:29.988172 exec_cmd.c:120          trace: exec: 'git' 'rev-list' '--objects' '--stdin' '--not' '--all'
+14:01:29.992975 git.c:344               trace: built-in: git 'rev-list' '--objects' '--stdin' '--not' '--all'
+14:01:30.004283 run-command.c:334       trace: run_command: 'gc' '--auto'
+14:01:30.004604 exec_cmd.c:120          trace: exec: 'git' 'gc' '--auto'
+14:01:30.006659 git.c:344               trace: built-in: git 'gc' '--auto'
+14:01:30.007441 run-command.c:334       trace: run_command: 'merge' 'FETCH_HEAD'
+14:01:30.007705 exec_cmd.c:120          trace: exec: 'git' 'merge' 'FETCH_HEAD'
+14:01:30.009590 git.c:344               trace: built-in: git 'merge' 'FETCH_HEAD'
+Already up-to-date.
